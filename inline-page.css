@@ -1,0 +1,109 @@
+/* 外層：滿版固定在最上方 */
+.nav-area {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+}
+
+/* 內層容器：控制中間內容的最大寬度 */
+.container {
+  max-width: 1200px; /* 你想讓中間內容的最大寬度 */
+  margin: 0 auto; /* 置中 */
+  padding: 0 20px; /* 左右保留內距 */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 90px;
+}
+
+/* 右邊區塊：連結 + 按鈕 */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* 連結與按鈕間距 */
+}
+
+/* 導覽列連結 */
+.nav-links {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li {
+  margin: 0 16px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #505563;
+  font-weight: 500;
+}
+
+/* 按鈕 */
+.headerbutton {
+  background-color: #da3743;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.headerbutton:before {
+  content: '';
+  display: inline-block;
+  height: 20px;
+  width: 27px;
+  background: url(https://inline.imgix.net/images/ot-logo-white.png) no-repeat center;
+  background-size: contain;
+  margin-right: 10px;
+}
+
+/* Area 1 */
+.text-area1 {
+  margin-top: 200px;
+  font-size: 44px;
+  min-height: 600px;
+  background-image: url(https://inline.company/wp-content/uploads/2023/12/New-official-website_v2_首圖.png);
+  background-size: cover; /* 把圖片放大到覆蓋整個容器 */
+  background-position: center;
+}
+
+.text-content {
+  display: flex;
+  flex-direction: column; /* 垂直排列文字 */
+  justify-content: center; /* 垂直置中 */
+  align-items: flex-start;
+  gap: 10px;
+  height: 100%; /* 或父容器高度，確保能垂直置中 */
+}
+
+/* 主標題 44px */
+.main-title {
+  font-size: 44px;
+  display: flex; /* 讓 span 在同一行 */
+  align-items: baseline; /* 垂直對齊 */
+}
+
+.title-color {
+  color: #ff6337;
+}
+
+/* 次標題 20px 或可改小一點 */
+.sub-title span {
+  font-size: 20px;
+}
+
+/* 段落 16px */
+.text-content p {
+  font-size: 16px;
+  margin: 0;
+}
