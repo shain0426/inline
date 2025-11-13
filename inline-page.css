@@ -1,5 +1,5 @@
 /* 外層：滿版固定在最上方 */
-.nav-area {
+header {
   position: fixed;
   top: 0;
   left: 0;
@@ -22,28 +22,18 @@
 }
 
 /* 右邊區塊：連結 + 按鈕 */
-.nav-right {
+.nav-cover {
   display: flex;
   align-items: center;
   gap: 10px; /* 連結與按鈕間距 */
+  line-height: 40px;
 }
 
 /* 導覽列連結 */
 .nav-links {
-  display: flex;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.nav-links li {
-  margin: 0 16px;
-}
-
-.nav-links a {
   text-decoration: none;
   color: #505563;
-  font-weight: 500;
+  margin: 12px;
 }
 
 /* 按鈕 */
@@ -52,58 +42,635 @@
   color: #fff;
   text-decoration: none;
   border-radius: 30px;
-  padding: 10px 20px;
+  padding: 10px 28px;
   display: flex;
   align-items: center;
+  font-weight: bold;
 }
 
 .headerbutton:before {
-  content: '';
+  content: "";
   display: inline-block;
   height: 20px;
   width: 27px;
-  background: url(https://inline.imgix.net/images/ot-logo-white.png) no-repeat center;
-  background-size: contain;
+  background: url(https://inline.imgix.net/images/ot-logo-white.png) no-repeat
+    center;
+  background-size: cover;
   margin-right: 10px;
 }
 
 /* Area 1 */
-.text-area1 {
-  margin-top: 200px;
+.img-area1 {
+  margin-top: 8px;
   font-size: 44px;
   min-height: 600px;
   background-image: url(https://inline.company/wp-content/uploads/2023/12/New-official-website_v2_首圖.png);
-  background-size: cover; /* 把圖片放大到覆蓋整個容器 */
+  background-size: cover;
   background-position: center;
+  padding-top: 200px;
 }
 
 .text-content {
   display: flex;
-  flex-direction: column; /* 垂直排列文字 */
-  justify-content: center; /* 垂直置中 */
+  flex-direction: column;
+  justify-content: center;
   align-items: flex-start;
   gap: 10px;
-  height: 100%; /* 或父容器高度，確保能垂直置中 */
+  height: 100%;
 }
 
-/* 主標題 44px */
+/* 主標題 */
 .main-title {
+  font-family: impact, sans-serif;
   font-size: 44px;
-  display: flex; /* 讓 span 在同一行 */
-  align-items: baseline; /* 垂直對齊 */
 }
 
-.title-color {
+.main-title2 {
+  font-family: impact, sans-serif;
+  font-size: 44px;
   color: #ff6337;
 }
 
-/* 次標題 20px 或可改小一點 */
-.sub-title span {
+/* 次標題 */
+.sub-title {
   font-size: 20px;
+  font-weight: bold;
 }
 
-/* 段落 16px */
 .text-content p {
   font-size: 16px;
   margin: 0;
+  letter-spacing: 1px;
+}
+
+.button1 {
+  background-color: #064c8c;
+  border-color: #064c8c;
+  border-radius: 7px;
+  color: white;
+  padding: 12px 20px 12px 20px;
+}
+
+/* Area2 */
+
+.img-area2 {
+  margin: 0px;
+  font-size: 44px;
+  min-height: 425px;
+  background-image: url(https://inline.company/wp-content/uploads/2023/12/New-official-website_v2_country.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 50% 50%;
+  padding-top: 200px;
+  position: relative;
+}
+
+.text-content2 {
+  text-align: center;
+  font-family: "Noto Sans Japanese-Normal", sans-serif !important;
+  font-size: 13pt;
+  position: absolute;
+  top: 100px; /* 控制垂直位置 */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Area3 */
+.text-main3 {
+  font-family: "Noto Sans Japanese-Normal", sans-serif !important;
+  text-align: center;
+  color: #ec6300;
+  font-size: 28px;
+}
+
+.text-sub3 {
+  font-family: "Noto Sans Japanese-Normal", sans-serif !important;
+  text-align: center;
+  font-size: 32px;
+}
+
+.booking-title {
+  color: #064c8c;
+  font-size: 18px;
+  text-align: center;
+  margin-left: 240px;
+}
+
+.booking-section {
+  background-image: url("https://inline.company/wp-content/uploads/2024/07/New-official-website_v2_hp_background1.png");
+  background-size: cover;
+  background-position: center;
+  padding: 60px 0;
+  font-family: "Noto Sans TC", sans-serif;
+}
+
+.booking-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 80px;
+}
+
+.booking-image {
+  flex: 1;
+  text-align: left;
+}
+
+.booking-image img {
+  width: 100%;
+  max-width: 520px;
+}
+
+.booking-text {
+  flex: 1;
+  color: #333;
+}
+
+.booking-title {
+  font-size: 24px;
+  margin-bottom: 40px;
+  transform: translateX(-95%);
+}
+
+.booking-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.booking-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+}
+
+.booking-stitle {
+  font-size: 20px;
+  margin: 0;
+}
+
+.booking-scontent {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #555;
+  margin-top: 6px;
+}
+
+/* 候位 */
+.waiting-section {
+  background-image: url("https://inline.company/wp-content/uploads/2024/07/New-official-website_v2_hp_background2.png");
+  padding: 60px 0;
+  font-family: "Noto Sans TC", sans-serif;
+  background-size: cover;
+  background-position: right;
+}
+
+.partner-title {
+  text-align: center;
+  font-size: 28px;
+  font-family: "Noto Sans TC", sans-serif;
+  padding: 40px;
+}
+
+/* 合作夥伴標籤 */
+.partner-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  text-align: center;
+  font-family: "Noto Sans TC", sans-serif;
+}
+
+.partner-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.partner-tags-wrapper {
+  border-bottom: 1px solid #e0e0e0; /* 整個標籤容器灰色底線 */
+}
+
+.partner-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px; /* 標籤間距 */
+  justify-content: center;
+}
+
+.partner-tags a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+  padding: 16px 12px;
+  border-bottom: 2px solid transparent; /* 初始無橘線 */
+}
+
+.partner-tags a.active {
+  border-bottom: 4px solid #f97316; /* 選中標籤橘色線 */
+}
+
+.partner-logos {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr); /* 一列 6 個格子 */
+  gap: 24px;
+  justify-items: center;
+  align-items: center;
+}
+
+.partner-logos img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* 訂位表單 */
+.form-section {
+  background-image: url("https://inline.company/wp-content/uploads/2024/07/New-official-website_v2_form_background.png");
+  background-size: cover;
+  margin: 0 auto;
+  padding: 80px 40px;
+  text-align: center;
+  font-family: "Noto Sans TC", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-wrap {
+  width: 700px;
+  background-color: white;
+  border-radius: 20px;
+}
+
+.slogon {
+  color: #ff6600;
+  font-size: 24px;
+  padding: 24px;
+  margin: 20px;
+}
+
+.slogon div {
+  margin-bottom: 16px;
+}
+
+.slogon-footer {
+  font-size: 18px;
+  margin-bottom: 100px;
+}
+
+.form-title {
+  color: #064c8c;
+}
+
+.notice {
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: red;
+}
+
+.no-underline {
+  text-decoration: none; /* 去掉底線 */
+}
+
+.form-group {
+  margin-top: 36px;
+  display: flex;
+  flex-direction: column;
+  padding: 40px 100px;
+}
+
+.form-label {
+  display: block;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #333;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* 修正破折號 */
+}
+
+.form-control:focus {
+  border-color: #000000;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(25, 118, 210, 0.2);
+}
+
+/* 下拉選單 */
+select.form-control {
+  appearance: none; /* 移除瀏覽器預設箭頭 */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+
+  width: 100%;
+  padding: 12px 40px 12px 16px; /* 右側留空給箭頭 */
+  font-size: 16px;
+  line-height: 1.4;
+  color: #333;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+
+  /* Inline 官網上下箭頭 PNG */
+  background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAOCAYAAAASVl2WAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyJpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMy1jMDExIDY2LjE0NTY2MSwgMjAxMi8wMi8wNi0xNDo1NjoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoV2luZG93cykiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6NjA0Q0FGMUI4RTU1MTFFMzhGMThCQzUzMTMxMzdBN0YiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6NjA0Q0FGMUM4RTU1MTFFMzhGMThCQzUzMTMxMzdBN0YiPiA8eG1wTU06RGVyaXZlZEZyb20gc3RSZWY6aW5zdGFuY2VJRD0ieG1wLmlpZDo2MDRDQUYxOThFNTUxMUUzOEYxOEJDNTMxMzEzN0E3RiIgc3RSZWY6ZG9jdW1lbnRJRD0ieG1wLmRpZDo2MDRDQUYxQThFNTUxMUUzOEYxOEJDNTMxMzEzN0E3RiIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Pq8U8ZgAAAClSURBVHjaYpw7dw4DEggEYh4gXgwTYEGS5AfiyVD6FBDfBAkyISloB2JpqAlLgZgNWYENEGciKTYG4haYFSCVKA6BglIg3gdSIAHEfQzYASfj////GfABJgYCgGXevLlyQNoDh/xrkBteAHEREKtjUeAJsuIXEKdgkewG4h0wNxwB4ulIkmeBuAbdkZVA/BSIvwBxNNRklLj4CMS50KC+CRMECDAA5ogdqmResXgAAAAASUVORK5CYII=");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+
+  text-align: center;
+}
+
+/* 送出按鈕 */
+.btn-submit {
+  width: 120px;
+  height: 40px;
+  background-color: #ec6337;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+.form-text {
+  font-size: 10px;
+}
+
+.slogon2 {
+  padding: 40px;
+  font-size: 28px;
+}
+
+.btn-more {
+  background-color: #064c8c;
+  border-color: #064c8c;
+  border-radius: 10px;
+  font-size: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 20px 30px 20px 30px;
+}
+
+/* 聯絡區塊 */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 左右各半 */
+  /* gap: 100px; */
+}
+
+.phone-number {
+  text-align: center;
+  font-family: helvetica, arial, sans-serif;
+  font-size: 18pt;
+}
+
+.phone-number a {
+  color: #000000;
+  text-decoration: none;
+}
+
+.bottom-liner {
+  border-left: 1px solid #cbd1dc;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.btn-try-free {
+  background-color: #ec6337;
+  border-color: #ec6337;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  color: white;
+  padding: 12px 20px 12px 20px;
+  text-decoration: none;
+}
+
+/* footer */
+#footer {
+  background-color: #252932;
+  color: #e3e6ed;
+  padding: 60px 0 20px 0;
+}
+
+.footer-container {
+  position: relative;
+  width: 1200px;
+  margin: 0 auto;
+  padding: 32px;
+  font-family: "Noto Sans Japanese-Normal", sans-serif !important;
+
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.four-columns {
+  width: 260px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+/* 左一 */
+.logo-size {
+  width: 90px;
+  height: 36px;
+}
+
+.company-info {
+  margin-top: 25px;
+  line-height: 1;
+  font-style: normal;
+}
+
+.tax-id {
+  font-size: 14px;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.address-detail {
+  font-size: 12.3px;
+}
+
+.address-detail div {
+  margin: 2px 0;
+}
+
+#footer h3 {
+  font: 13px Montserrat, Arial, Helvetica, sans-serif;
+  color: #e3e6ed;
+}
+
+/* 左二 */
+.sitemap-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sitemap-item {
+  margin-bottom: 16px;
+}
+
+.sitemap-item a {
+  text-decoration: none;
+  color: #e3e6ed;
+  font-size: 16px;
+  display: block; /* 讓整條佔滿寬度 */
+  width: 100%;
+  border-bottom: 1px solid #666666;
+  position: relative;
+  padding: 10px 10px 10px 0;
+  box-sizing: border-box; /* 讓 padding 不影響寬度 */
+}
+
+.sitemap-item a:hover {
+  color: #ff6e06;
+}
+
+/* 左三 */
+.contact-item {
+  padding: 2px 0;
+  line-height: 1.5;
+}
+
+.footer-link {
+  text-decoration: none;
+  color: #e3e6ed;
+}
+
+.footer-link:hover {
+  color: #ff6e06;
+}
+
+/* 語言切換 */
+.language-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.language-list li {
+  border-bottom: 1px solid #666666;
+  padding: 10px 0;
+}
+
+.language-list a,
+.language-list span {
+  color: #e3e6ed;
+  text-decoration: none;
+}
+
+.language-list a:hover,
+.language-list span:hover {
+  color: #ff6e06;
+}
+
+.language-list span.active {
+  color: #000000;
+}
+
+/* 左四 */
+.footer-section {
+  margin-top: 25px;
+  font-style: normal;
+}
+
+.footer-section h3 a {
+  text-decoration: none;
+  font: 13px Montserrat, Arial, Helvetica, sans-serif;
+  color: #e3e6ed;
+  margin-bottom: 10px;
+}
+
+.footer-section h3 a:hover {
+  color: #ff6e06;
+}
+
+.facebook-widget {
+  font-size: 12.3px;
+  line-height: 1.5;
+}
+
+.facebook-widget iframe {
+  width: 100%;
+  max-width: 260px;
+  height: 130px;
+  border: none;
+}
+
+/* 最底部 */
+#copyright {
+  font-family: "Noto Sans TC", sans-serif !important;
+  background-color: #191c23;
+  color: #9ea6b7;
+  padding: 15px 0 13px 0;
+}
+
+#copyright .container {
+  position: relative;
+  width: 1200px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+#copyright .copyright-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+#copyright .footer-link {
+  color: #9ea6b7;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+#copyright .footer-link:hover {
+  color: #ff6e06;
+}
+
+#copyright .social-icons {
+  margin-left: 500px; /* 將 icon 推到最右邊 */
+}
+
+#copyright .social-icons ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#copyright .social-icons li {
+  margin-left: 18px;
+}
+
+#copyright .social-icons a {
+  color: #e3e6ed;
+  font-size: 24px;
+  display: inline-block;
+}
+
+#copyright .social-icons a:hover {
+  color: #ff6e06;
 }
